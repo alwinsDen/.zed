@@ -1,38 +1,24 @@
-// Workspace tasks — run with `task: spawn` (cmd-shift-R style) in Zed.
 [
-  {
-    "label": "check workspace",
-    "command": "cargo check",
-    "use_new_terminal": false,
-    "allow_concurrent_runs": false,
-    "reveal": "never"
-  },
-  {
-    "label": "build workspace",
-    "command": "cargo build",
-    "use_new_terminal": false,
-    "allow_concurrent_runs": false,
-    "reveal": "never"
-  },
-  {
-    "label": "run game (v-26-2026)",
-    "command": "cargo run -p v-26-2026",
-    "use_new_terminal": false,
-    "allow_concurrent_runs": false,
-    "reveal": "always"
-  },
-  {
-    "label": "check plugin lib",
-    "command": "cargo check -p custom-plugins-bevy",
-    "use_new_terminal": false,
-    "allow_concurrent_runs": false,
-    "reveal": "never"
-  },
-  {
-    "label": "check cli",
-    "command": "cargo check -p isosceles-cli",
-    "use_new_terminal": false,
-    "allow_concurrent_runs": false,
-    "reveal": "never"
-  }
+	{
+		"label": "clean workspace",
+		"command": "cargo clean",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "build workspace",
+		"command": "cargo build",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "run game (v-26-2026)",
+		"command": "cargo",
+		"args": ["run", "-p", "v-26-2026"],
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
 ]
