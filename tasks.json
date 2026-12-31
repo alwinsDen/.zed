@@ -1,20 +1,21 @@
 [
+	// commmands for isosceles games
 	{
-		"label": "clean workspace",
+		"label": "[isosceles] clean workspace",
 		"command": "cargo clean",
 		"use_new_terminal": false,
 		"allow_concurrent_runs": false,
 		"reveal": "always",
 	},
 	{
-		"label": "build workspace",
+		"label": "[isosceles] build workspace",
 		"command": "cargo build",
 		"use_new_terminal": false,
 		"allow_concurrent_runs": false,
 		"reveal": "always",
 	},
 	{
-		"label": "run game (v-26-2026)",
+		"label": "[isosceles] run v-26-2026",
 		"command": "cargo",
 		"args": ["run", "-p", "v-26-2026"],
 		"use_new_terminal": false,
@@ -22,9 +23,54 @@
 		"reveal": "always",
 	},
 	{
-		"label": "cargo format",
+		"label": "[isosceles] cargo format",
 		"command": "cargo",
 		"args": ["fmt"],
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "[isosceles] cargo check",
+		"command": "cargo",
+		"args": ["check"],
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "[isosceles-web] dev mode v-26-2026",
+		"command": "cd v-26-2026 && (trunk watch | python3 -m http.server 8000 --directory dist-v-26-2026)",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "[isosceles-web] release v-26-2026",
+		"command": "cd v-26-2026 && trunk build --release",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+
+	// commands for alwisden.com web repo
+	{
+		"label": "[alwinsden-web] build cloudflare",
+		"command": "pnpm build:cloudflare-aw",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "[alwinsden-web] dev cloudflare",
+		"command": "pnpm dev:cloudflare-aw",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "[alwinsden-web] deploy cloudflare",
+		"command": "pnpm deploy:cloudflare-aw",
 		"use_new_terminal": false,
 		"allow_concurrent_runs": false,
 		"reveal": "always",
